@@ -18,9 +18,9 @@
             "email": "hosmelq@gmail.com"
         }
     ],
-    "homepage": "https://hosmelq.com/docs/laravel-audit-logs",
+    "homepage": "https://hosmelq.com/docs/laravel-audit-logs/v2/introduction/",
     "support": {
-        "docs": "https://hosmelq.com/docs/laravel-audit-logs"
+        "docs": "https://hosmelq.com/docs/laravel-audit-logs/v2/introduction/"
     },
     "require": {
         "php": "^8.4",
