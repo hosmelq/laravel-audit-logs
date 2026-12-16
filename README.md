@@ -9,7 +9,7 @@ composer require hosmelq/laravel-audit-logs
 php artisan audit-log:install
 ```
 
-Read the [full documentation](https://hosmelq.com/docs/laravel-audit-logs/v2/introduction/).
+Read the [full documentation](https://hosmelq.com/docs/laravel-audit-logs/v3/introduction/).
 
 ## Development
 
